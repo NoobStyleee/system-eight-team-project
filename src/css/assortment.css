@@ -1,6 +1,6 @@
 .assortment {
   background-color: #ebf8ed;
-  padding: 32px 16px;  
+  padding: 32px 16px;
 }
 .assortment-title {
   font-family: 'Comfortaa', sans-serif;
@@ -19,7 +19,7 @@
   width: 288px;
   margin-bottom: 16px;
 }
-.img-desktop-last{
+.img-desktop-last {
   margin-bottom: 16px;
   border-radius: 32px;
 }
@@ -29,9 +29,9 @@
   padding: 8px 20px;
   width: 288px;
   height: 40px;
-  font-family: "Fira Sans", sans-serif;
+  font-family: 'Fira Sans', sans-serif;
   font-weight: 400;
-  font-size: 16px; 
+  font-size: 16px;
   line-height: 160%;
   color: #030a06;
   background-color: transparent;
@@ -40,20 +40,20 @@
   width: 288px;
   min-width: 200px;
 }
-.assortment-card-text{
+.assortment-card-text {
   font-family: 'Fira Sans', sans-serif;
   font-weight: 400;
-  font-size: 14px;  
+  font-size: 14px;
   line-height: 160%;
   text-align: center;
   color: #030a06;
   margin-bottom: 8px;
   max-width: 288px;
 }
-.assortment-card-text-extra{
+.assortment-card-text-extra {
   font-family: 'Fira Sans', sans-serif;
   font-weight: 400;
-  font-size: 14px;  
+  font-size: 14px;
   line-height: 160%;
   text-align: center;
   color: #030a06;
@@ -63,7 +63,7 @@
 .assortment-card-title {
   font-family: 'Fira Sans', sans-serif;
   font-weight: 600;
-  font-size: 18px;  
+  font-size: 18px;
   line-height: 160%;
   text-align: center;
   color: #030a06;
@@ -71,7 +71,7 @@
 .assortment-price {
   font-family: 'Fira Sans', sans-serif;
   font-weight: 600;
-  font-size: 20px; 
+  font-size: 20px;
   line-height: 160%;
   text-align: center;
   color: #030a06;
@@ -80,8 +80,10 @@
   display: flex;
   flex-wrap: wrap;
   gap: 40px;
+  align-items: center;
+  justify-content: center;
 }
-.text{
+.text {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -89,27 +91,27 @@
   margin-bottom: 16px;
 }
 @media screen and (min-width: 768px) {
-  .img-desktop-last{
+  .img-desktop-last {
     width: 340px;
     margin-bottom: 16px;
     border-radius: 32px;
   }
   .assortment {
     padding: 64px 32px;
-  }  
+  }
   .assortment-goods-bag {
     display: flex;
     flex-wrap: wrap;
     gap: 48px 24px;
     list-style: none;
   }
-  .assortment-price-extra{
+  .assortment-price-extra {
     margin-bottom: 22px;
   }
   .assortment-card-bag {
     text-align: center;
     width: calc((100% - 24px) / 2);
-  }  
+  }
   .assortment-title {
     font-family: 'Comfortaa', sans-serif;
     font-weight: 700;
@@ -127,9 +129,9 @@
     padding: 8px 20px;
     width: 340px;
     height: 40px;
-    font-family: "Fira Sans", sans-serif;
+    font-family: 'Fira Sans', sans-serif;
     font-weight: 400;
-    font-size: 16px;    
+    font-size: 16px;
     line-height: 160%;
     color: #030a06;
   }
@@ -141,15 +143,15 @@
   }
   .img-desktop {
     border-radius: 32px;
-    width: 340px;  
+    width: 340px;
     display: block;
   }
-  .assortment-card-text{
-  max-width: 340px;
+  .assortment-card-text {
+    max-width: 340px;
   }
 }
-@media screen and (min-width: 1440px) {  
-  .img-desktop-last{
+@media screen and (min-width: 1440px) {
+  .img-desktop-last {
     margin-bottom: 27px;
     border-radius: 32px;
   }
@@ -186,8 +188,8 @@
     width: calc((100% - 72px) / 4);
   }
   .assortment-card-urban {
-  max-width: 280px;
-  } 
+    max-width: 280px;
+  }
   .assortment-card-title {
     font-family: 'Fira Sans', sans-serif;
     font-weight: 600;
@@ -200,14 +202,14 @@
     display: block;
   }
   .assortment-button {
-    font-family: "Fira Sans", sans-serif;
+    font-family: 'Fira Sans', sans-serif;
     font-weight: 400;
     font-size: 16px;
     border: 1px solid #030a06;
     border-radius: 6px;
     padding: 8px 20px;
     max-width: 310px;
-    height: 40px;    
+    height: 40px;
     line-height: 160%;
     color: #030a06;
   }
@@ -217,7 +219,7 @@
     border: 1px solid #030a06;
     transition: 0.3s;
   }
-  .assortment-div-text{
+  .assortment-div-text {
     margin-bottom: 27px;
   }
 }
